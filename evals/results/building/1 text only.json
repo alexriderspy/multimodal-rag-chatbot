@@ -1,0 +1,642 @@
+[
+ {
+  "id": "q01",
+  "kind": "chart",
+  "question": "How many AI job postings in the US asked for retrieval augmented generation in 2025?",
+  "answer": "In 2025, 1,047 AI job postings in the United States asked for retrieval augmented generation [1].",
+  "right": false,
+  "found_page": true,
+  "sources": [
+   "page 207, part 1",
+   "page 204, part 2",
+   "page 206, part 1",
+   "page 206, part 2",
+   "page 205, part 1"
+  ],
+  "seconds": 7.5
+ },
+ {
+  "id": "q02",
+  "kind": "chart",
+  "question": "How many AI job postings in the US asked for LangGraph in 2025?",
+  "answer": "In 2025, 5,430 AI job postings in the United States asked for LangGraph [4].",
+  "right": false,
+  "found_page": true,
+  "sources": [
+   "page 204, part 2",
+   "page 207, part 1",
+   "page 206, part 2",
+   "page 208, part 1",
+   "page 205, part 1"
+  ],
+  "seconds": 5.1
+ },
+ {
+  "id": "q03",
+  "kind": "chart",
+  "question": "How many AI job postings in the US asked for SQL in 2025?",
+  "answer": "142,037 [5]",
+  "right": false,
+  "found_page": true,
+  "sources": [
+   "page 206, part 2",
+   "page 204, part 2",
+   "page 208, part 1",
+   "page 207, part 1",
+   "page 206, part 1"
+  ],
+  "seconds": 4.6
+ },
+ {
+  "id": "q04",
+  "kind": "chart",
+  "question": "How many AI job postings in the US asked for prompt engineering in 2025?",
+  "answer": "In 2025, 628 AI job postings in the United States asked for prompt engineering [1].",
+  "right": false,
+  "found_page": true,
+  "sources": [
+   "page 207, part 1",
+   "page 204, part 2",
+   "page 206, part 2",
+   "page 206, part 1",
+   "page 205, part 1"
+  ],
+  "seconds": 3.0
+ },
+ {
+  "id": "q05",
+  "kind": "chart",
+  "question": "How many AI job postings in the US asked for multi-agent systems in 2024?",
+  "answer": "In 2024, 6,395 AI job postings in the United States asked for multi-agent systems [1].",
+  "right": false,
+  "found_page": true,
+  "sources": [
+   "page 208, part 1",
+   "page 208, part 2",
+   "page 205, part 3",
+   "page 205, part 1",
+   "page 204, part 2"
+  ],
+  "seconds": 3.8
+ },
+ {
+  "id": "q06",
+  "kind": "chart",
+  "question": "How many AI job postings in the US asked for Microsoft Copilot in 2025?",
+  "answer": "The number of AI job postings in the United States that asked for Microsoft Copilot in 2025 was 1,310 [1].",
+  "right": false,
+  "found_page": true,
+  "sources": [
+   "page 208, part 1",
+   "page 204, part 2",
+   "page 206, part 2",
+   "page 208, part 2",
+   "page 207, part 1"
+  ],
+  "seconds": 3.6
+ },
+ {
+  "id": "q07",
+  "kind": "chart",
+  "question": "Which AI agent skill was in the most US job postings in 2025?",
+  "answer": "Python was the most frequently cited specialized skill in AI job postings in the United States in 2025, appearing in 258,674 posts. [2]",
+  "right": false,
+  "found_page": true,
+  "sources": [
+   "page 208, part 2",
+   "page 205, part 2",
+   "page 205, part 1",
+   "page 204, part 2",
+   "page 205, part 3"
+  ],
+  "seconds": 3.5
+ },
+ {
+  "id": "q08",
+  "kind": "chart",
+  "question": "How many AI investment rounds of more than 1 billion dollars were there in 2025?",
+  "answer": "In 2025, there were 28 AI investment rounds exceeding $1 billion, up from 15 in 2024 [2].",
+  "right": true,
+  "found_page": false,
+  "sources": [
+   "page 178, part 3",
+   "page 180, part 1",
+   "page 177, part 1",
+   "page 187, part 1",
+   "page 179, part 1"
+  ],
+  "seconds": 3.5
+ },
+ {
+  "id": "q09",
+  "kind": "chart",
+  "question": "How many AI private investment events were there in total in 2024?",
+  "answer": "I couldn't find that in this report.",
+  "right": false,
+  "found_page": false,
+  "sources": [
+   "page 180, part 1",
+   "page 179, part 1",
+   "page 178, part 3",
+   "page 187, part 1",
+   "page 182, part 1"
+  ],
+  "seconds": 2.7
+ },
+ {
+  "id": "q10",
+  "kind": "chart",
+  "question": "What share of companies with 5 billion dollars or more in revenue have fully scaled AI?",
+  "answer": "I couldn't find that in this report.",
+  "right": false,
+  "found_page": false,
+  "sources": [
+   "page 189, part 3",
+   "page 187, part 2",
+   "page 173, part 2",
+   "page 178, part 3",
+   "page 180, part 2"
+  ],
+  "seconds": 2.6
+ },
+ {
+  "id": "q11",
+  "kind": "chart",
+  "question": "What share of companies with less than 100 million dollars in revenue are still experimenting with AI?",
+  "answer": "I couldn't find that in this report.",
+  "right": false,
+  "found_page": false,
+  "sources": [
+   "page 195, part 1",
+   "page 173, part 2",
+   "page 187, part 2",
+   "page 189, part 3",
+   "page 171, part 1"
+  ],
+  "seconds": 2.3
+ },
+ {
+  "id": "q12",
+  "kind": "chart",
+  "question": "How much did OpenAI spend on compute in 2025?",
+  "answer": "OpenAI’s reported annual compute spend in 2025 was $16.3 billion [5].",
+  "right": true,
+  "found_page": true,
+  "sources": [
+   "page 176, part 1",
+   "page 175, part 2",
+   "page 176, part 2",
+   "page 190, part 1",
+   "page 190, part 2"
+  ],
+  "seconds": 2.6
+ },
+ {
+  "id": "q13",
+  "kind": "chart",
+  "question": "How much did Anthropic spend on inference in 2025?",
+  "answer": "Anthropic’s annual compute spend on inference in 2025 was $16.30 billion, as shown in the chart on page 190 [3].",
+  "right": false,
+  "found_page": true,
+  "sources": [
+   "page 190, part 2",
+   "page 176, part 1",
+   "page 190, part 1",
+   "page 177, part 1",
+   "page 192, part 4"
+  ],
+  "seconds": 3.1
+ },
+ {
+  "id": "q14",
+  "kind": "chart",
+  "question": "What share of US retail trade job postings needed AI skills in 2025?",
+  "answer": "I couldn't find that in this report.",
+  "right": false,
+  "found_page": true,
+  "sources": [
+   "page 205, part 1",
+   "page 209, part 1",
+   "page 204, part 2",
+   "page 206, part 2",
+   "page 206, part 1"
+  ],
+  "seconds": 3.7
+ },
+ {
+  "id": "q15",
+  "kind": "chart",
+  "question": "What share of job postings in Canada needed AI skills in 2025?",
+  "answer": "In 2025, Canada had 3.31% of all job postings that required AI skills [1].",
+  "right": false,
+  "found_page": true,
+  "sources": [
+   "page 204, part 2",
+   "page 206, part 2",
+   "page 205, part 1",
+   "page 209, part 1",
+   "page 205, part 2"
+  ],
+  "seconds": 3.6
+ },
+ {
+  "id": "q16",
+  "kind": "chart",
+  "question": "What share of all US job postings mentioned AI agent skills in 2025?",
+  "answer": "In 2025, 0.69% of all US job postings mentioned AI agent skills [1].",
+  "right": false,
+  "found_page": true,
+  "sources": [
+   "page 208, part 2",
+   "page 204, part 2",
+   "page 205, part 1",
+   "page 206, part 2",
+   "page 205, part 3"
+  ],
+  "seconds": 3.2
+ },
+ {
+  "id": "q17",
+  "kind": "chart",
+  "question": "What was the net AI talent migration to the United Arab Emirates in 2025, per 10,000 LinkedIn members?",
+  "answer": "The net AI talent migration to the United Arab Emirates in 2025 was 2.48 per 10,000 LinkedIn members [2].",
+  "right": false,
+  "found_page": true,
+  "sources": [
+   "page 214, part 1",
+   "page 216, part 3",
+   "page 215, part 2",
+   "page 215, part 1",
+   "page 204, part 2"
+  ],
+  "seconds": 4.0
+ },
+ {
+  "id": "q18",
+  "kind": "chart",
+  "question": "What was Mistral AI's annualized revenue?",
+  "answer": "Mistral AI’s annualized revenue was $400M [2].",
+  "right": true,
+  "found_page": true,
+  "sources": [
+   "page 189, part 1",
+   "page 189, part 3",
+   "page 191, part 2",
+   "page 175, part 1",
+   "page 190, part 1"
+  ],
+  "seconds": 2.6
+ },
+ {
+  "id": "q19",
+  "kind": "chart",
+  "question": "What share of companies expect AI to shrink their software engineering teams over the next year?",
+  "answer": "One-third of organizations surveyed expect AI to reduce their workforce in the coming year, with anticipated decreases highest in software engineering [1].",
+  "right": false,
+  "found_page": true,
+  "sources": [
+   "page 173, part 4",
+   "page 224, part 2",
+   "page 224, part 1",
+   "page 197, part 2",
+   "page 225, part 2"
+  ],
+  "seconds": 2.7
+ },
+ {
+  "id": "q20",
+  "kind": "chart",
+  "question": "How much private AI investment did France get in 2025?",
+  "answer": "I couldn't find that in this report.",
+  "right": false,
+  "found_page": true,
+  "sources": [
+   "page 179, part 1",
+   "page 182, part 2",
+   "page 182, part 1",
+   "page 180, part 1",
+   "page 178, part 3"
+  ],
+  "seconds": 3.1
+ },
+ {
+  "id": "q21",
+  "kind": "chart",
+  "question": "How many industrial robots were installed in Mexico in 2024?",
+  "answer": "I couldn't find that in this report.",
+  "right": false,
+  "found_page": true,
+  "sources": [
+   "page 229, part 1",
+   "page 227, part 2",
+   "page 229, part 2",
+   "page 227, part 3",
+   "page 228, part 1"
+  ],
+  "seconds": 3.1
+ },
+ {
+  "id": "q22",
+  "kind": "chart",
+  "question": "How did industrial robot installations in Italy change from 2023 to 2024?",
+  "answer": "Industrial robot installations in Italy grew by 33% from 2023 to 2024, as shown in the annual growth rate chart for geographic areas [3].",
+  "right": false,
+  "found_page": true,
+  "sources": [
+   "page 227, part 2",
+   "page 229, part 1",
+   "page 230, part 1",
+   "page 227, part 3",
+   "page 227, part 1"
+  ],
+  "seconds": 3.6
+ },
+ {
+  "id": "q23",
+  "kind": "chart",
+  "question": "How many collaborative robots were installed in the world in 2024?",
+  "answer": "In 2024, collaborative robots accounted for 13.6% of all new industrial robot installations, which totaled 542,000 globally, meaning 73,632 collaborative robots were installed [1].",
+  "right": false,
+  "found_page": true,
+  "sources": [
+   "page 227, part 2",
+   "page 229, part 1",
+   "page 229, part 2",
+   "page 227, part 3",
+   "page 228, part 1"
+  ],
+  "seconds": 3.0
+ },
+ {
+  "id": "q24",
+  "kind": "chart",
+  "question": "How many service robots were installed in hospitality in 2023?",
+  "answer": "I couldn't find that in this report.",
+  "right": false,
+  "found_page": true,
+  "sources": [
+   "page 230, part 2",
+   "page 227, part 2",
+   "page 230, part 1",
+   "page 228, part 1",
+   "page 229, part 1"
+  ],
+  "seconds": 3.0
+ },
+ {
+  "id": "q25",
+  "kind": "text",
+  "question": "What share of organizations used AI in at least one business function in 2025?",
+  "answer": "88% of organizations reported using AI in at least one business function in 2025 [1].",
+  "right": true,
+  "found_page": true,
+  "sources": [
+   "page 193, part 2",
+   "page 173, part 3",
+   "page 193, part 1",
+   "page 194, part 1",
+   "page 193, part 3"
+  ],
+  "seconds": 2.7
+ },
+ {
+  "id": "q26",
+  "kind": "text",
+  "question": "How much is generative AI worth to US consumers each year, by early 2026?",
+  "answer": "Generative AI is worth an estimated $172 billion annually to U.S. consumers by early 2026 [1].",
+  "right": true,
+  "found_page": true,
+  "sources": [
+   "page 171, part 1",
+   "page 173, part 2",
+   "page 192, part 1",
+   "page 192, part 4",
+   "page 192, part 3"
+  ],
+  "seconds": 2.9
+ },
+ {
+  "id": "q27",
+  "kind": "text",
+  "question": "How much did Python mentions in AI job postings grow since 2013 to 2015?",
+  "answer": "Python mentions in AI job postings grew by 391% since 2013–15 to 2025 [3].",
+  "right": true,
+  "found_page": true,
+  "sources": [
+   "page 205, part 2",
+   "page 205, part 3",
+   "page 206, part 2",
+   "page 173, part 3",
+   "page 204, part 2"
+  ],
+  "seconds": 3.0
+ },
+ {
+  "id": "q28",
+  "kind": "text",
+  "question": "Which country had the highest share of job postings that needed AI skills in 2025?",
+  "answer": "In 2025, Singapore led with 4.69% of all job postings that required AI skills [1].",
+  "right": true,
+  "found_page": true,
+  "sources": [
+   "page 204, part 2",
+   "page 214, part 1",
+   "page 205, part 1",
+   "page 212, part 2",
+   "page 209, part 1"
+  ],
+  "seconds": 3.1
+ },
+ {
+  "id": "q29",
+  "kind": "text",
+  "question": "What share of job postings in the information sector needed AI skills in 2025?",
+  "answer": "In 2025, AI skills appeared in a 13.2% share of job postings in the information sector [2].",
+  "right": true,
+  "found_page": true,
+  "sources": [
+   "page 204, part 2",
+   "page 209, part 1",
+   "page 205, part 1",
+   "page 206, part 2",
+   "page 205, part 2"
+  ],
+  "seconds": 3.0
+ },
+ {
+  "id": "q30",
+  "kind": "text",
+  "question": "What share of Washington, D.C. job postings needed AI skills in 2025?",
+  "answer": "I couldn't find that in this report.",
+  "right": false,
+  "found_page": false,
+  "sources": [
+   "page 204, part 2",
+   "page 206, part 2",
+   "page 205, part 1",
+   "page 209, part 1",
+   "page 206, part 1"
+  ],
+  "seconds": 3.1
+ },
+ {
+  "id": "q31",
+  "kind": "text",
+  "question": "Which country had the highest concentration of AI talent in 2025?",
+  "answer": "Israel had the highest concentration of AI talent in 2025, at 2.1%. [1]",
+  "right": true,
+  "found_page": true,
+  "sources": [
+   "page 214, part 1",
+   "page 214, part 2",
+   "page 204, part 2",
+   "page 212, part 2",
+   "page 215, part 1"
+  ],
+  "seconds": 3.5
+ },
+ {
+  "id": "q32",
+  "kind": "text",
+  "question": "What share of AI talent in the United States are women?",
+  "answer": "In the United States, women represent a 34.3% share of AI talent compared to men’s 65.7% share [2].",
+  "right": true,
+  "found_page": true,
+  "sources": [
+   "page 215, part 2",
+   "page 215, part 1",
+   "page 218, part 4",
+   "page 210, part 2",
+   "page 210, part 1"
+  ],
+  "seconds": 3.3
+ },
+ {
+  "id": "q33",
+  "kind": "text",
+  "question": "How many AI job postings did California have in 2025?",
+  "answer": "California had 170,881 AI job postings in 2025 [1].",
+  "right": true,
+  "found_page": true,
+  "sources": [
+   "page 210, part 1",
+   "page 204, part 2",
+   "page 211, part 2",
+   "page 205, part 1",
+   "page 208, part 1"
+  ],
+  "seconds": 3.6
+ },
+ {
+  "id": "q34",
+  "kind": "text",
+  "question": "How much did Google report in capital spending in 2025?",
+  "answer": "Google reported more than $150 billion in capital expenditures in 2025 [1].",
+  "right": true,
+  "found_page": true,
+  "sources": [
+   "page 191, part 1",
+   "page 177, part 1",
+   "page 176, part 1",
+   "page 175, part 1",
+   "page 179, part 1"
+  ],
+  "seconds": 3.1
+ },
+ {
+  "id": "q35",
+  "kind": "not there",
+  "question": "How many AI job postings in the US asked for CrewAI in 2025?",
+  "answer": "I couldn't find that in this report.",
+  "right": true,
+  "found_page": false,
+  "sources": [
+   "page 204, part 2",
+   "page 205, part 1",
+   "page 206, part 2",
+   "page 206, part 1",
+   "page 208, part 1"
+  ],
+  "seconds": 3.6
+ },
+ {
+  "id": "q36",
+  "kind": "not there",
+  "question": "What is the average salary of an AI engineer in the US?",
+  "answer": "I couldn't find that in this report.",
+  "right": true,
+  "found_page": false,
+  "sources": [
+   "page 207, part 1",
+   "page 206, part 1",
+   "page 211, part 1",
+   "page 208, part 1",
+   "page 171, part 1"
+  ],
+  "seconds": 5.0
+ },
+ {
+  "id": "q37",
+  "kind": "not there",
+  "question": "How many AI job postings in the US asked for LangGraph in 2023?",
+  "answer": "I couldn't find that in this report.",
+  "right": true,
+  "found_page": false,
+  "sources": [
+   "page 204, part 2",
+   "page 207, part 1",
+   "page 205, part 3",
+   "page 206, part 2",
+   "page 205, part 1"
+  ],
+  "seconds": 3.1
+ },
+ {
+  "id": "q38",
+  "kind": "not there",
+  "question": "How many industrial robots were installed in Brazil in 2024?",
+  "answer": "I couldn't find that in this report.",
+  "right": true,
+  "found_page": false,
+  "sources": [
+   "page 227, part 2",
+   "page 229, part 1",
+   "page 229, part 2",
+   "page 227, part 3",
+   "page 228, part 1"
+  ],
+  "seconds": 0.4
+ },
+ {
+  "id": "q39",
+  "kind": "not there",
+  "question": "What was Nvidia's revenue in 2025?",
+  "answer": "I couldn't find that in this report.",
+  "right": true,
+  "found_page": false,
+  "sources": [
+   "page 176, part 1",
+   "page 177, part 1",
+   "page 175, part 1",
+   "page 192, part 4",
+   "page 189, part 3"
+  ],
+  "seconds": 4.6
+ },
+ {
+  "id": "q40",
+  "kind": "not there",
+  "question": "How many AI job postings in Germany asked for retrieval augmented generation?",
+  "answer": "I couldn't find that in this report.",
+  "right": true,
+  "found_page": false,
+  "sources": [
+   "page 204, part 2",
+   "page 205, part 1",
+   "page 207, part 2",
+   "page 205, part 2",
+   "page 207, part 1"
+  ],
+  "seconds": 2.3
+ }
+]

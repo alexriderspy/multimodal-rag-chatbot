@@ -1,0 +1,402 @@
+[
+ {
+  "id": "u01",
+  "kind": "chart",
+  "question": "How much private money went into AI in Israel from 2013 to 2025 in total?",
+  "answer": "I couldn't find that in this report.",
+  "right": false,
+  "found_page": false,
+  "sources": [
+   "page 179, part 1",
+   "page 178, part 3",
+   "page 180, part 1",
+   "page 182, part 2",
+   "page 179, part 2"
+  ],
+  "seconds": 5.1
+ },
+ {
+  "id": "u02",
+  "kind": "chart",
+  "question": "How many new AI companies got funding in Japan between 2013 and 2025?",
+  "answer": "I couldn't find that in this report.",
+  "right": false,
+  "found_page": false,
+  "sources": [
+   "page 180, part 2",
+   "page 176, part 1",
+   "page 175, part 1",
+   "page 177, part 1",
+   "page 178, part 3"
+  ],
+  "seconds": 2.9
+ },
+ {
+  "id": "u03",
+  "kind": "chart",
+  "question": "How many new AI companies got funding in the United Kingdom in 2025?",
+  "answer": "The United Kingdom had 64 newly funded AI companies in 2025, as shown in the chart on page 182 [5].",
+  "right": false,
+  "found_page": true,
+  "sources": [
+   "page 176, part 1",
+   "page 177, part 1",
+   "page 180, part 2",
+   "page 175, part 1",
+   "page 182, part 3"
+  ],
+  "seconds": 3.4
+ },
+ {
+  "id": "u04",
+  "kind": "chart",
+  "question": "How much faster did AI hiring grow than overall hiring in Belgium in 2025?",
+  "answer": "Belgium recorded a 21.5% relative AI hiring growth in 2025, which is faster than overall hiring growth [1].",
+  "right": true,
+  "found_page": true,
+  "sources": [
+   "page 212, part 2",
+   "page 213, part 3",
+   "page 204, part 2",
+   "page 209, part 1",
+   "page 213, part 4"
+  ],
+  "seconds": 3.5
+ },
+ {
+  "id": "u05",
+  "kind": "chart",
+  "question": "How much did AI talent concentration grow in Portugal from 2019 to 2025?",
+  "answer": "Portugal’s AI talent concentration grew by 108% from 2019 to 2025 [2].",
+  "right": false,
+  "found_page": true,
+  "sources": [
+   "page 214, part 1",
+   "page 214, part 2",
+   "page 204, part 2",
+   "page 209, part 1",
+   "page 178, part 3"
+  ],
+  "seconds": 3.8
+ },
+ {
+  "id": "u06",
+  "kind": "chart",
+  "question": "What share of people in Norway used AI in the second half of 2025?",
+  "answer": "I couldn't find that in this report.",
+  "right": false,
+  "found_page": true,
+  "sources": [
+   "page 201, part 1",
+   "page 193, part 2",
+   "page 204, part 2",
+   "page 202, part 1",
+   "page 173, part 3"
+  ],
+  "seconds": 2.9
+ },
+ {
+  "id": "u07",
+  "kind": "chart",
+  "question": "What was AI diffusion in South Korea in the first half of 2025?",
+  "answer": "I couldn't find that in this report.",
+  "right": false,
+  "found_page": true,
+  "sources": [
+   "page 201, part 1",
+   "page 203, part 1",
+   "page 171, part 1",
+   "page 204, part 2",
+   "page 175, part 1"
+  ],
+  "seconds": 2.2
+ },
+ {
+  "id": "u08",
+  "kind": "chart",
+  "question": "What share of organizations in Europe used AI in 2023?",
+  "answer": "I couldn't find that in this report.",
+  "right": false,
+  "found_page": true,
+  "sources": [
+   "page 193, part 2",
+   "page 173, part 3",
+   "page 194, part 1",
+   "page 204, part 2",
+   "page 202, part 1"
+  ],
+  "seconds": 2.8
+ },
+ {
+  "id": "u09",
+  "kind": "chart",
+  "question": "What share of companies said AI improved customer satisfaction?",
+  "answer": "45% of respondents reported that AI usage had improved employee and customer satisfaction [1].",
+  "right": true,
+  "found_page": false,
+  "sources": [
+   "page 195, part 1",
+   "page 193, part 2",
+   "page 219, part 3",
+   "page 220, part 2",
+   "page 197, part 2"
+  ],
+  "seconds": 3.1
+ },
+ {
+  "id": "u10",
+  "kind": "chart",
+  "question": "What share of companies said AI made their costs worse?",
+  "answer": "No more than 7% of respondents believed AI usage had worsened cost metrics [1].",
+  "right": true,
+  "found_page": false,
+  "sources": [
+   "page 195, part 1",
+   "page 195, part 2",
+   "page 197, part 2",
+   "page 173, part 2",
+   "page 220, part 2"
+  ],
+  "seconds": 2.2
+ },
+ {
+  "id": "u11",
+  "kind": "chart",
+  "question": "What share of companies don't use AI agents at all in software engineering?",
+  "answer": "About two-thirds or more of respondents reported no use of AI agents in software engineering [2].",
+  "right": false,
+  "found_page": false,
+  "sources": [
+   "page 197, part 2",
+   "page 197, part 1",
+   "page 173, part 3",
+   "page 195, part 1",
+   "page 194, part 1"
+  ],
+  "seconds": 2.8
+ },
+ {
+  "id": "u12",
+  "kind": "chart",
+  "question": "What share of US utilities job postings needed AI skills in 2024?",
+  "answer": "I couldn't find that in this report.",
+  "right": false,
+  "found_page": false,
+  "sources": [
+   "page 205, part 1",
+   "page 204, part 2",
+   "page 205, part 2",
+   "page 211, part 1",
+   "page 206, part 2"
+  ],
+  "seconds": 3.9
+ },
+ {
+  "id": "u13",
+  "kind": "chart",
+  "question": "What share of US AI job postings that ask for generative AI skills mention prompt engineering in 2025?",
+  "answer": "In 2025, prompt engineering accounted for 0.62% of US AI job postings that mention generative AI skills [2].",
+  "right": false,
+  "found_page": true,
+  "sources": [
+   "page 207, part 2",
+   "page 207, part 1",
+   "page 205, part 2",
+   "page 204, part 2",
+   "page 208, part 2"
+  ],
+  "seconds": 3.9
+ },
+ {
+  "id": "u14",
+  "kind": "chart",
+  "question": "What share of AI agent job postings in the US mentioned ChatGPT in 2024?",
+  "answer": "I couldn't find that in this report.",
+  "right": false,
+  "found_page": true,
+  "sources": [
+   "page 205, part 3",
+   "page 208, part 2",
+   "page 205, part 2",
+   "page 204, part 2",
+   "page 205, part 1"
+  ],
+  "seconds": 2.8
+ },
+ {
+  "id": "u15",
+  "kind": "chart",
+  "question": "What share of US finance and insurance job postings needed AI skills in 2025?",
+  "answer": "In 2025, AI skills appeared in 5.3% of finance and insurance job postings in the United States [1].",
+  "right": true,
+  "found_page": true,
+  "sources": [
+   "page 209, part 1",
+   "page 204, part 2",
+   "page 205, part 1",
+   "page 206, part 1",
+   "page 206, part 2"
+  ],
+  "seconds": 4.3
+ },
+ {
+  "id": "u16",
+  "kind": "text",
+  "question": "How much of the world's new industrial robots did China install in 2024?",
+  "answer": "In 2024, China installed 295,000 industrial robots, which accounted for 54.4% of global installations [1].",
+  "right": true,
+  "found_page": true,
+  "sources": [
+   "page 229, part 1",
+   "page 229, part 2",
+   "page 227, part 2",
+   "page 227, part 3",
+   "page 174, part 1"
+  ],
+  "seconds": 3.5
+ },
+ {
+  "id": "u17",
+  "kind": "text",
+  "question": "How big are the productivity gains from AI in software development?",
+  "answer": "Productivity gains from AI in software development are 26%, as reported by Cui et al. (2025) for developers using GitHub Copilot, who completed 26% more pull requests [2].",
+  "right": true,
+  "found_page": true,
+  "sources": [
+   "page 174, part 1",
+   "page 220, part 2",
+   "page 220, part 3",
+   "page 219, part 4",
+   "page 219, part 2"
+  ],
+  "seconds": 3.2
+ },
+ {
+  "id": "u18",
+  "kind": "text",
+  "question": "How many industrial robots were working in the world in 2024?",
+  "answer": "In 2024, the total operational stock of industrial robots in the world was 4,664,000. [5]",
+  "right": true,
+  "found_page": true,
+  "sources": [
+   "page 227, part 2",
+   "page 229, part 1",
+   "page 227, part 3",
+   "page 229, part 2",
+   "page 228, part 1"
+  ],
+  "seconds": 3.7
+ },
+ {
+  "id": "u19",
+  "kind": "text",
+  "question": "How fast did generative AI reach 53% of people?",
+  "answer": "Generative AI reached approximately 53% adoption within three years of its mass-market introduction, which began in 2022 with the release of ChatGPT [1].",
+  "right": true,
+  "found_page": true,
+  "sources": [
+   "page 199, part 2",
+   "page 171, part 1",
+   "page 173, part 3",
+   "page 199, part 3",
+   "page 207, part 2"
+  ],
+  "seconds": 3.1
+ },
+ {
+  "id": "u20",
+  "kind": "text",
+  "question": "How much has employment fallen for workers aged 22 to 25 in the jobs most exposed to AI?",
+  "answer": "Employment for workers aged 22 to 25 in the most AI-exposed occupations has fallen roughly 16% relative to the least-exposed, after controlling for firm-type effects [3].",
+  "right": true,
+  "found_page": true,
+  "sources": [
+   "page 173, part 4",
+   "page 221, part 3",
+   "page 222, part 2",
+   "page 223, part 1",
+   "page 171, part 2"
+  ],
+  "seconds": 3.1
+ },
+ {
+  "id": "u21",
+  "kind": "not there",
+  "question": "What share of people in Kenya used AI in the second half of 2025?",
+  "answer": "I couldn't find that in this report.",
+  "right": true,
+  "found_page": false,
+  "sources": [
+   "page 202, part 1",
+   "page 193, part 2",
+   "page 204, part 2",
+   "page 201, part 1",
+   "page 173, part 3"
+  ],
+  "seconds": 3.0
+ },
+ {
+  "id": "u22",
+  "kind": "not there",
+  "question": "How many AI job postings in the US asked for Rust in 2025?",
+  "answer": "I couldn't find that in this report.",
+  "right": true,
+  "found_page": false,
+  "sources": [
+   "page 204, part 2",
+   "page 205, part 1",
+   "page 207, part 1",
+   "page 208, part 1",
+   "page 206, part 2"
+  ],
+  "seconds": 4.2
+ },
+ {
+  "id": "u23",
+  "kind": "not there",
+  "question": "What was Perplexity's annualized revenue in 2025?",
+  "answer": "I couldn't find that in this report.",
+  "right": true,
+  "found_page": false,
+  "sources": [
+   "page 177, part 1",
+   "page 176, part 1",
+   "page 175, part 1",
+   "page 180, part 1",
+   "page 192, part 4"
+  ],
+  "seconds": 2.7
+ },
+ {
+  "id": "u24",
+  "kind": "not there",
+  "question": "What share of US finance and insurance job postings needed AI skills in 2019?",
+  "answer": "I couldn't find that in this report.",
+  "right": true,
+  "found_page": false,
+  "sources": [
+   "page 204, part 2",
+   "page 205, part 1",
+   "page 209, part 1",
+   "page 206, part 2",
+   "page 205, part 2"
+  ],
+  "seconds": 2.0
+ },
+ {
+  "id": "u25",
+  "kind": "not there",
+  "question": "How many people work at OpenAI?",
+  "answer": "I couldn't find that in this report.",
+  "right": true,
+  "found_page": false,
+  "sources": [
+   "page 175, part 2",
+   "page 189, part 3",
+   "page 180, part 2",
+   "page 176, part 2",
+   "page 176, part 1"
+  ],
+  "seconds": 2.5
+ }
+]

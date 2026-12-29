@@ -1,0 +1,40 @@
+{"id": "q01", "kind": "chart", "question": "How many AI job postings in the US asked for retrieval augmented generation in 2025?", "answer": ["12,609"], "page": 207}
+{"id": "q02", "kind": "chart", "question": "How many AI job postings in the US asked for LangGraph in 2025?", "answer": ["4,294"], "page": 208}
+{"id": "q03", "kind": "chart", "question": "How many AI job postings in the US asked for SQL in 2025?", "answer": ["151,191"], "page": 206}
+{"id": "q04", "kind": "chart", "question": "How many AI job postings in the US asked for prompt engineering in 2025?", "answer": ["22,227"], "page": 207}
+{"id": "q05", "kind": "chart", "question": "How many AI job postings in the US asked for multi-agent systems in 2024?", "answer": ["1,635"], "page": 208}
+{"id": "q06", "kind": "chart", "question": "How many AI job postings in the US asked for Microsoft Copilot in 2025?", "answer": ["6,395"], "page": 208}
+{"id": "q07", "kind": "chart", "question": "Which AI agent skill was in the most US job postings in 2025?", "answer": ["Agentic AI"], "page": 208}
+{"id": "q08", "kind": "chart", "question": "How many AI investment rounds of more than 1 billion dollars were there in 2025?", "answer": ["28"], "page": 181}
+{"id": "q09", "kind": "chart", "question": "How many AI private investment events were there in total in 2024?", "answer": ["3,538"], "page": 181}
+{"id": "q10", "kind": "chart", "question": "What share of companies with 5 billion dollars or more in revenue have fully scaled AI?", "answer": ["10%"], "page": 197}
+{"id": "q11", "kind": "chart", "question": "What share of companies with less than 100 million dollars in revenue are still experimenting with AI?", "answer": ["39%"], "page": 197}
+{"id": "q12", "kind": "chart", "question": "How much did OpenAI spend on compute in 2025?", "answer": ["16.3"], "page": 190}
+{"id": "q13", "kind": "chart", "question": "How much did Anthropic spend on inference in 2025?", "answer": ["2.7"], "page": 190}
+{"id": "q14", "kind": "chart", "question": "What share of US retail trade job postings needed AI skills in 2025?", "answer": ["1.67%"], "page": 209}
+{"id": "q15", "kind": "chart", "question": "What share of job postings in Canada needed AI skills in 2025?", "answer": ["3%"], "page": 204}
+{"id": "q16", "kind": "chart", "question": "What share of all US job postings mentioned AI agent skills in 2025?", "answer": ["0.23%"], "page": 206}
+{"id": "q17", "kind": "chart", "question": "What was the net AI talent migration to the United Arab Emirates in 2025, per 10,000 LinkedIn members?", "answer": ["4.4"], "page": 215}
+{"id": "q18", "kind": "chart", "question": "What was Mistral AI's annualized revenue?", "answer": ["400"], "page": 189}
+{"id": "q19", "kind": "chart", "question": "What share of companies expect AI to shrink their software engineering teams over the next year?", "answer": ["32%"], "page": 225}
+{"id": "q20", "kind": "chart", "question": "How much private AI investment did France get in 2025?", "answer": ["4.36"], "page": 182}
+{"id": "q21", "kind": "chart", "question": "How many industrial robots were installed in Mexico in 2024?", "answer": ["5.6", "5,600"], "page": 229}
+{"id": "q22", "kind": "chart", "question": "How did industrial robot installations in Italy change from 2023 to 2024?", "answer": ["16%"], "page": 230}
+{"id": "q23", "kind": "chart", "question": "How many collaborative robots were installed in the world in 2024?", "answer": ["65", "65,000"], "page": 228}
+{"id": "q24", "kind": "chart", "question": "How many service robots were installed in hospitality in 2023?", "answer": ["54", "54,000"], "page": 230}
+{"id": "q25", "kind": "text", "question": "What share of organizations used AI in at least one business function in 2025?", "answer": ["88%"], "page": 193}
+{"id": "q26", "kind": "text", "question": "How much is generative AI worth to US consumers each year, by early 2026?", "answer": ["172"], "page": 192}
+{"id": "q27", "kind": "text", "question": "How much did Python mentions in AI job postings grow since 2013 to 2015?", "answer": ["391%"], "page": 205}
+{"id": "q28", "kind": "text", "question": "Which country had the highest share of job postings that needed AI skills in 2025?", "answer": ["Singapore"], "page": 204}
+{"id": "q29", "kind": "text", "question": "What share of job postings in the information sector needed AI skills in 2025?", "answer": ["13.2%", "13.22%"], "page": 209}
+{"id": "q30", "kind": "text", "question": "What share of Washington, D.C. job postings needed AI skills in 2025?", "answer": ["6.2%", "6.18%"], "page": 210}
+{"id": "q31", "kind": "text", "question": "Which country had the highest concentration of AI talent in 2025?", "answer": ["Israel"], "page": 214}
+{"id": "q32", "kind": "text", "question": "What share of AI talent in the United States are women?", "answer": ["34.3%"], "page": 215}
+{"id": "q33", "kind": "text", "question": "How many AI job postings did California have in 2025?", "answer": ["170,881"], "page": 210}
+{"id": "q34", "kind": "text", "question": "How much did Google report in capital spending in 2025?", "answer": ["150"], "page": 191}
+{"id": "q35", "kind": "not there", "question": "How many AI job postings in the US asked for CrewAI in 2025?", "answer": [], "page": null}
+{"id": "q36", "kind": "not there", "question": "What is the average salary of an AI engineer in the US?", "answer": [], "page": null}
+{"id": "q37", "kind": "not there", "question": "How many AI job postings in the US asked for LangGraph in 2023?", "answer": [], "page": null}
+{"id": "q38", "kind": "not there", "question": "How many industrial robots were installed in Brazil in 2024?", "answer": [], "page": null}
+{"id": "q39", "kind": "not there", "question": "What was Nvidia's revenue in 2025?", "answer": [], "page": null}
+{"id": "q40", "kind": "not there", "question": "How many AI job postings in Germany asked for retrieval augmented generation?", "answer": [], "page": null}
